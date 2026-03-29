@@ -45,12 +45,12 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Norma McNicol", rating: 5, text: "Chris and the team transformed my tiny garden into a beautiful space.  The team were hard working and professional. Also Chris helped me find the materials and features I wanted. Thank you!", date: "a month ago" },
+    { name: "Harjeet Drubra", rating: 5, text: "Ryan and his team are the best garden maintenance that I have used in the area. I have large gardens both front and back which Ryan has maintained for several years. He not only keeps the gardens looking great but is also excellent at proactively suggesting work to be done. I highly recommend Ryan and Penn Garden Maintenance.", date: "7 months ago", badge: "Local Guide" },
+    { name: "Mike Dugdale", rating: 5, text: "Excellent service, very helpful friendly staff and a great job", date: "a year ago" },
+    { name: "John Penberthy-Smith", rating: 5, text: "Great personal service, knowledgeable and good advice. Hard working and responsive", date: "a year ago" },
+    { name: "Sonya Fesiak", rating: 5, text: "Since moving to the Uk 3 years ago, I have trusted PGM to maintain my garden to make it a fabulous place to relax in and entertain. Since then, I have moved to a new home with a much larger garden and everyone on the team was able to easily adapt to the much larger space. The team is always on time and quotes time frames accurately for extra jobs required. Very friendly and approachable staff, happy to see them on the property every week :).", date: "3 years ago", badge: "Local Guide" },
+    { name: "Hamdan Ulhaq", rating: 1, text: "Not Happy at all he was fine in the beginning and then he over charged me . As double what I was paying my last gardener. He was so rude I won’t recommend him .", date: "3 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Penn Garden Maintenance Ltd | Professional Garden Maintenance in High Wycombe",
